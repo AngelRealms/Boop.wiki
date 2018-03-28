@@ -1,0 +1,3 @@
+# Wiki
+This Wiki is going to provide the tools you need for making Boop Programs!
+To get started, head over to the tutorial!
