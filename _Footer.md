@@ -1,0 +1,1 @@
+![Boop!](https://github.com/AngelRealms/Boop/blob/master/boop/logo.png?raw=true)
