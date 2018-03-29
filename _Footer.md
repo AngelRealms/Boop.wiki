@@ -1,1 +1,1 @@
-![Boop!](https://github.com/AngelRealms/Boop/blob/master/boop/logo.png?raw=true)
+Coded and Distributed by Alpha
